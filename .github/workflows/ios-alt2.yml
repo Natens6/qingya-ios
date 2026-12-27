@@ -1,0 +1,136 @@
+name: iOS Build Alt2
+
+on:
+  push:
+    branches: [build-alt2]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-build-alt2
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-14
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch source bundle
+        run: |
+          set -euo pipefail
+          curl -L --fail --retry 4 --retry-delay 3 --max-time 240 -o /tmp/qingya-src.zip "https://aka.doubaocdn.com/s/aFic7pPSQa"
+          unzip -q -o /tmp/qingya-src.zip -d .
+          ls -la
+          test -f project.yml
+          test -f QingYa/AppStore.swift
+
+      - name: Show Xcode and simulators
+        run: |
+          xcodebuild -version
+          xcrun simctl list devices available | grep -E "iPhone" | head -n 8 || true
+
+      - name: Install XcodeGen
+        run: |
+          if ! command -v xcodegen >/dev/null 2>&1; then
+            brew install xcodegen
+          fi
+          xcodegen --version
+
+      - name: Generate Xcode project
+        run: xcodegen generate --spec project.yml
+
+      - name: Run unit tests
+        run: |
+          set -euo pipefail
+          UDID=$(xcrun simctl list devices available | grep -E "iPhone" | head -n 1 | sed -E 's/.*\(([0-9A-Fa-f-]{36})\).*/\1/')
+          if [ -z "$UDID" ]; then
+            echo "No iPhone simulator found"
+            xcrun simctl list devices available
+            exit 1
+          fi
+          echo "Using simulator $UDID"
+          mkdir -p build
+          set -o pipefail
+          xcodebuild test \
+            -project QingYa.xcodeproj \
+            -scheme QingYa \
+            -destination "platform=iOS Simulator,id=$UDID" \
+            -derivedDataPath build/DerivedData \
+            | tee build/test.log
+
+      - name: Build unsigned archive
+        run: |
+          set -euo pipefail
+          mkdir -p build
+          set -o pipefail
+          xcodebuild archive \
+            -project QingYa.xcodeproj \
+            -scheme QingYa \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -archivePath build/QingYa.xcarchive \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            | tee build/archive.log
+
+      - name: Package IPA
+        run: |
+          set -euo pipefail
+          APP_PATH="build/QingYa.xcarchive/Products/Applications/QingYa.app"
+          test -d "$APP_PATH"
+          rm -rf build/Payload build/QingYa.ipa
+          mkdir -p build/Payload
+          cp -R "$APP_PATH" build/Payload/
+          (cd build && zip -qry QingYa.ipa Payload)
+          ls -lh build/QingYa.ipa
+          unzip -l build/QingYa.ipa | head -n 24
+
+      - name: Upload IPA artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: QingYa-ipa
+          path: build/QingYa.ipa
+          if-no-files-found: error
+
+      - name: Publish IPA to builds branch
+        if: success()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p publish
+          cp build/QingYa.ipa publish/QingYa.ipa
+          cp build/test.log publish/test.log
+          cd publish
+          git init -b builds
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add QingYa.ipa test.log
+          git commit -m "chore: publish unsigned IPA from ${GITHUB_SHA}"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/builds-alt2
+
+      - name: Publish diagnostics on failure
+        if: failure()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -u
+          mkdir -p diag
+          cp build/test.log diag/test.log 2>/dev/null || echo "no test.log captured" > diag/test.log
+          cp build/archive.log diag/archive.log 2>/dev/null || echo "no archive.log captured" > diag/archive.log
+          printf "run=%s\nstatus=%s\nsha=%s\n" "${GITHUB_RUN_ID}" "failure" "${GITHUB_SHA}" > diag/status.txt
+          cd diag
+          git init -b diagnostics
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "diagnostics ${GITHUB_RUN_NUMBER}"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/diagnostics-alt2
