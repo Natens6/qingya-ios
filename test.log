@@ -1,0 +1,616 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild test -project QingYa.xcodeproj -scheme QingYa -destination "platform=iOS Simulator,id=30C6870E-AA68-44A7-B12E-03E531DF4DD1" -derivedDataPath build/DerivedData
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'QingYaTests' in project 'QingYa'
+        ➜ Explicit dependency on target 'QingYa' in project 'QingYa'
+    Target 'QingYa' in project 'QingYa' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/qingya-ios/qingya-ios/QingYa/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: ede523565f14b85091cb4a556228947f
+Build description path: /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/XCBuildData/ede523565f14b85091cb4a556228947f.xcbuilddata
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+    cd /Users/runner/work/qingya-ios/qingya-ios/QingYa.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products
+    cd /Users/runner/work/qingya-ios/qingya-ios/QingYa.xcodeproj
+    builtin-create-build-directory /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products
+
+CreateBuildDirectory /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex
+    cd /Users/runner/work/qingya-ios/qingya-ios/QingYa.xcodeproj
+    builtin-create-build-directory /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa-eb271f6b7e8f6992469a6b2e5179d2da-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/qingya-ios/qingya-ios/QingYa.xcodeproj
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa-eb271f6b7e8f6992469a6b2e5179d2da-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/qingya-ios/qingya-ios/QingYa.xcodeproj
+    builtin-create-build-directory /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/qingya-ios/qingya-ios/QingYa.xcodeproj
+    builtin-create-build-directory /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.hmap (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/empty-QingYaTests.plist (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/empty-QingYaTests.plist
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests.hmap (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests.DependencyStaticMetadataFileList (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests.DependencyMetadataFileList (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-project-headers.hmap (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-own-target-headers.hmap (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-generated-files.hmap (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-all-target-headers.hmap (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-all-non-framework-target-headers.hmap (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.SwiftFileList (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests_const_extract_protocols.json (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.SwiftConstValuesFileList (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.LinkFileList (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests-OutputFileMap.json (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.DependencyStaticMetadataFileList (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.DependencyMetadataFileList (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-project-headers.hmap (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-own-target-headers.hmap (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-generated-files.hmap (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-all-target-headers.hmap (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-all-non-framework-target-headers.hmap (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-DebugDylibPath-normal-arm64.txt (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-DebugDylibInstallName-normal-arm64.txt (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa_const_extract_protocols.json (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.SwiftFileList (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.SwiftConstValuesFileList (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.LinkFileList (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa-OutputFileMap.json (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/Entitlements-Simulated.plist (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    write-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/Entitlements-Simulated.plist
+
+MkDir /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /bin/mkdir -p /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest
+
+MkDir /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /bin/mkdir -p /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns
+
+MkDir /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /bin/mkdir -p /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks
+
+MkDir /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /bin/mkdir -p /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app
+
+ProcessProductPackaging "" /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.app-Simulated.xcent (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "FAKETEAMID.com.wenfei.qingya";
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.app-Simulated.xcent
+
+ProcessProductPackagingDER /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.app-Simulated.xcent /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.app-Simulated.xcent.der (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /usr/bin/derq query -f xml -i /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.app-Simulated.xcent -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.app-Simulated.xcent.der --raw
+
+Ld /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/__preview.dylib normal (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.2-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -install_name @rpath/QingYa.debug.dylib -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa_dependency_info.dat -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.app-Simulated.xcent.der -Xlinker -no_adhoc_codesign -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/__preview.dylib
+
+MkDir /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_output/unthinned (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /bin/mkdir -p /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_output/thinned (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /bin/mkdir -p /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/qingya-ios/qingya-ios/QingYa/Assets.xcassets (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/qingya-ios/qingya-ios/QingYa/Assets.xcassets --compile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region zh-Hans --target-device iphone --minimum-deployment-target 17.2 --platform iphonesimulator --bundle-identifier com.wenfei.qingya --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks/libXCTestBundleInject.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestBundleInject.dylib (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestBundleInject.dylib /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks/XCUnit.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks/XCTestSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks/XCTestCore.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks/XCTest.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks/Testing.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks
+
+CompileAssetCatalogVariant thinned /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app /Users/runner/work/qingya-ios/qingya-ios/QingYa/Assets.xcassets (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/qingya-ios/qingya-ios/QingYa/Assets.xcassets --compile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone17,1 --filter-for-device-os-version 18.5 --development-region zh-Hans --target-device iphone --minimum-deployment-target 17.2 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver QingYa normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QingYa -Onone -enforce-exclusivity\=checked @/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.2-simulator -g -module-cache-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-generated-files.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-own-target-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-project-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa-Swift.h -working-directory /Users/runner/work/qingya-ios/qingya-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ QingYa (in target 'QingYa' from project 'QingYa')
+EmitSwiftModule normal arm64 (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 Compiling\ AddMealView.swift,\ AppStore.swift,\ CameraPicker.swift,\ CheckInView.swift,\ Components.swift,\ DemoData.swift,\ DiaryView.swift,\ FoodDatabase.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/AddMealView.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/AppStore.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/CameraPicker.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/CheckInView.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/Components.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/DemoData.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/DiaryView.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/FoodDatabase.swift (in target 'QingYa' from project 'QingYa')
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/AddMealView.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/AppStore.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/CameraPicker.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/CheckInView.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/Components.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/DemoData.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/DiaryView.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/FoodDatabase.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 Compiling\ PlanEditorView.swift,\ ProfileView.swift,\ QingYaApp.swift,\ RootView.swift,\ Theme.swift,\ TrendsView.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/PlanEditorView.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/ProfileView.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/QingYaApp.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/RootView.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/Theme.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/TrendsView.swift /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'QingYa' from project 'QingYa')
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/PlanEditorView.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/ProfileView.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/QingYaApp.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/RootView.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/Theme.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/TrendsView.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+LinkAssetCatalog /Users/runner/work/qingya-ios/qingya-ios/QingYa/Assets.xcassets (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-linkAssetCatalog --thinned /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app --plist-output /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/AppIcon76x76@2x~ipad.png (in target 'QingYa' from project 'QingYa')
+note: Emplaced /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/AppIcon60x60@2x.png (in target 'QingYa' from project 'QingYa')
+note: Emplaced /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Assets.car (in target 'QingYa' from project 'QingYa')
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for QingYa (in target 'QingYa' from project 'QingYa')
+
+SwiftDriver\ Compilation\ Requirements QingYa normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QingYa -Onone -enforce-exclusivity\=checked @/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.2-simulator -g -module-cache-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-generated-files.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-own-target-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-project-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa-Swift.h -working-directory /Users/runner/work/qingya-ios/qingya-ios -experimental-emit-module-separately -disable-cmo
+
+ProcessInfoPlistFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Info.plist /Users/runner/work/qingya-ios/qingya-ios/QingYa/Info.plist (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-infoPlistUtility /Users/runner/work/qingya-ios/qingya-ios/QingYa/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/assetcatalog_generated_info.plist -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Info.plist
+
+SwiftMergeGeneratedHeaders /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/QingYa-Swift.h /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa-Swift.h (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa-Swift.h -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/QingYa-Swift.h
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.swiftmodule (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.swiftmodule /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.swiftdoc (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.swiftdoc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.abi.json (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.abi.json /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.swiftsourceinfo (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.swiftsourceinfo /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftCompile normal arm64 Compiling\ FoodVision.swift,\ HealthTips.swift,\ HomeView.swift,\ ImageStore.swift,\ Models.swift,\ NotificationManager.swift,\ OnboardingView.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/FoodVision.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/HealthTips.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/HomeView.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/ImageStore.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/Models.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/NotificationManager.swift /Users/runner/work/qingya-ios/qingya-ios/QingYa/OnboardingView.swift (in target 'QingYa' from project 'QingYa')
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/FoodVision.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/HealthTips.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/HomeView.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/ImageStore.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/Models.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+/Users/runner/work/qingya-ios/qingya-ios/QingYa/Models.swift:301:13: warning: initialization of immutable value 'heightMeters' was never used; consider replacing with assignment to '_' or removing it
+        let heightMeters = max(100, heightCm) / 100
+        ~~~~^~~~~~~~~~~~
+        _
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/NotificationManager.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYa/OnboardingView.swift (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling PlanEditorView.swift, ProfileView.swift, QingYaApp.swift, RootView.swift, Theme.swift, TrendsView.swift, GeneratedAssetSymbols.swift (in target 'QingYa' from project 'QingYa')
+
+SwiftDriver QingYaTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QingYaTests -Onone -enforce-exclusivity\=checked @/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.2-simulator -g -module-cache-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-generated-files.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-own-target-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-project-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests-Swift.h -working-directory /Users/runner/work/qingya-ios/qingya-ios -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ QingYaTests (in target 'QingYaTests' from project 'QingYa')
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYaTests/QingYaTests.swift (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftCompile normal arm64 Compiling\ QingYaTests.swift /Users/runner/work/qingya-ios/qingya-ios/QingYaTests/QingYaTests.swift (in target 'QingYaTests' from project 'QingYa')
+SwiftCompile normal arm64 /Users/runner/work/qingya-ios/qingya-ios/QingYaTests/QingYaTests.swift (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling AddMealView.swift, AppStore.swift, CameraPicker.swift, CheckInView.swift, Components.swift, DemoData.swift, DiaryView.swift, FoodDatabase.swift (in target 'QingYa' from project 'QingYa')
+
+SwiftDriverJobDiscovery normal arm64 Compiling FoodVision.swift, HealthTips.swift, HomeView.swift, ImageStore.swift, Models.swift, NotificationManager.swift, OnboardingView.swift (in target 'QingYa' from project 'QingYa')
+
+SwiftDriver\ Compilation QingYa normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QingYa -Onone -enforce-exclusivity\=checked @/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.2-simulator -g -module-cache-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-generated-files.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-own-target-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-project-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa-Swift.h -working-directory /Users/runner/work/qingya-ios/qingya-ios -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa.debug.dylib normal (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.2-simulator -dynamiclib -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.LinkFileList -install_name @rpath/QingYa.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -Xlinker -no_adhoc_codesign -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-ExecutorLinkFileList-normal-arm64.txt (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    construct-stub-executor-link-file-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa.debug.dylib /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'QingYa' from project 'QingYa')
+
+Ld /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa normal (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.2-simulator -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -F/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa-ExecutorLinkFileList-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.app-Simulated.xcent.der /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa
+
+ExtractAppIntentsMetadata (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name QingYa --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 17.2 --bundle-identifier com.wenfei.qingya --output /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app --target-triple arm64-apple-ios17.2-simulator --binary-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa --dependency-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa_dependency_info.dat --stringsdata-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.SwiftFileList --metadata-file-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/Objects-normal/arm64/QingYa.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-27 18:15:01.812 appintentsmetadataprocessor[3629:14254] Starting appintentsmetadataprocessor export
+2026-12-27 18:15:01.820 appintentsmetadataprocessor[3629:14254] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa.debug.dylib --scan-folder /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks --scan-folder /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns --scan-folder /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/SystemExtensions --scan-folder /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+AppIntentsSSUTraining (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Info.plist --temp-dir-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/ssu --bundle-id com.wenfei.qingya --product-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app --extracted-metadata-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/Metadata.appintents --metadata-file-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYa.build/QingYa.DependencyMetadataFileList --archive-ssu-assets
+2026-12-27 18:15:01.990 appintentsnltrainingprocessor[3633:14267] Parsing options for appintentsnltrainingprocessor
+2026-12-27 18:15:01.993 appintentsnltrainingprocessor[3633:14267] No AppShortcuts found - Skipping.
+
+ProcessInfoPlistFile /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/Info.plist /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/empty-QingYaTests.plist (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-infoPlistUtility /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/empty-QingYaTests.plist -producttype com.apple.product-type.bundle.unit-test -expandbuildsettings -format binary -platform iphonesimulator -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for QingYaTests (in target 'QingYaTests' from project 'QingYa')
+
+SwiftDriver\ Compilation\ Requirements QingYaTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QingYaTests -Onone -enforce-exclusivity\=checked @/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.2-simulator -g -module-cache-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-generated-files.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-own-target-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-project-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests-Swift.h -working-directory /Users/runner/work/qingya-ios/qingya-ios -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYaTests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.swiftmodule (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.swiftmodule /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYaTests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+SwiftMergeGeneratedHeaders /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources/QingYaTests-Swift.h /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests-Swift.h (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests-Swift.h -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources/QingYaTests-Swift.h
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYaTests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.swiftdoc (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.swiftdoc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYaTests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYaTests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.abi.json (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.abi.json /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYaTests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYaTests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.swiftsourceinfo (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.swiftsourceinfo /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYaTests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling QingYaTests.swift (in target 'QingYaTests' from project 'QingYa')
+
+SwiftDriver\ Compilation QingYaTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QingYaTests -Onone -enforce-exclusivity\=checked @/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios17.2-simulator -g -module-cache-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Index.noindex/DataStore -swift-version 5 -I /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -I /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-96ae0914227b19deccb34b33ba7b5dea.sdkstatcache -output-file-map /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-generated-files.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-own-target-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests-project-headers.hmap -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests-Swift.h -working-directory /Users/runner/work/qingya-ios/qingya-ios -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/QingYaTests normal (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios17.2-simulator -bundle -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -O0 -L/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.LinkFileList -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -bundle_loader /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa -Xlinker -object_path_lto -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.swiftmodule -framework XCTest -lXCTestSwiftSupport /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa.debug.dylib -Xlinker -no_adhoc_codesign -o /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/QingYaTests
+
+ExtractAppIntentsMetadata (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name QingYaTests --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 17.2 --bundle-identifier com.wenfei.qingya.tests --output /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest --target-triple arm64-apple-ios17.2-simulator --binary-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/QingYaTests --dependency-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests_dependency_info.dat --stringsdata-file /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.SwiftFileList --metadata-file-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/Objects-normal/arm64/QingYaTests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-27 18:15:09.440 appintentsmetadataprocessor[3732:14627] Starting appintentsmetadataprocessor export
+2026-12-27 18:15:09.445 appintentsmetadataprocessor[3732:14627] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/QingYaTests --scan-folder /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/Frameworks --scan-folder /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/PlugIns --scan-folder /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/SystemExtensions --scan-folder /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+AppIntentsSSUTraining (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/Info.plist --temp-dir-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/ssu --bundle-id com.wenfei.qingya.tests --product-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest --extracted-metadata-path /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest/Metadata.appintents --metadata-file-list /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Intermediates.noindex/QingYa.build/Debug-iphonesimulator/QingYaTests.build/QingYaTests.DependencyMetadataFileList --archive-ssu-assets
+2026-12-27 18:15:09.479 appintentsnltrainingprocessor[3740:14642] Parsing options for appintentsnltrainingprocessor
+2026-12-27 18:15:09.479 appintentsnltrainingprocessor[3740:14642] No AppShortcuts found - Skipping.
+
+CodeSign /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest
+
+RegisterExecutionPolicyException /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest
+
+Touch /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest (in target 'QingYaTests' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /usr/bin/touch -c /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/PlugIns/QingYaTests.xctest
+
+CodeSign /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa.debug.dylib (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/QingYa.debug.dylib
+
+CodeSign /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/__preview.dylib (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app/__preview.dylib
+
+CodeSign /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --timestamp\=none --generate-entitlement-der /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app
+
+RegisterExecutionPolicyException /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app
+
+Validate /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    builtin-validationUtility /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app (in target 'QingYa' from project 'QingYa')
+    cd /Users/runner/work/qingya-ios/qingya-ios
+    /usr/bin/touch -c /Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Build/Products/Debug-iphonesimulator/QingYa.app
+
+2026-12-27 18:17:12.272709+0000 QingYa[5215:20330] [library] load_eligibility_plist: Failed to open /Users/runner/Library/Developer/CoreSimulator/Devices/30C6870E-AA68-44A7-B12E-03E531DF4DD1/data/Containers/Data/Application/51C8C67D-7A27-42B6-8142-45475F4E3BA7/private/var/db/eligibilityd/eligibility.plist: No such file or directory(2)
+Test Suite 'All tests' started at 2026-12-27 18:17:21.758.
+Test Suite 'QingYaTests.xctest' started at 2026-12-27 18:17:21.760.
+Test Suite 'QingYaTests' started at 2026-12-27 18:17:21.760.
+Test Case '-[QingYaTests.QingYaTests testBelowHealthyBMIIsRejected]' started.
+Test Case '-[QingYaTests.QingYaTests testBelowHealthyBMIIsRejected]' passed (0.011 seconds).
+Test Case '-[QingYaTests.QingYaTests testCalorieFloorProtectsSmallerBody]' started.
+Test Case '-[QingYaTests.QingYaTests testCalorieFloorProtectsSmallerBody]' passed (0.006 seconds).
+Test Case '-[QingYaTests.QingYaTests testDemoDataIsCoherent]' started.
+Test Case '-[QingYaTests.QingYaTests testDemoDataIsCoherent]' passed (0.263 seconds).
+Test Case '-[QingYaTests.QingYaTests testFoodCaloriesScaleWithPortion]' started.
+Test Case '-[QingYaTests.QingYaTests testFoodCaloriesScaleWithPortion]' passed (0.005 seconds).
+Test Case '-[QingYaTests.QingYaTests testFoodDatabaseIntegrity]' started.
+Test Case '-[QingYaTests.QingYaTests testFoodDatabaseIntegrity]' passed (0.004 seconds).
+Test Case '-[QingYaTests.QingYaTests testFoodSearchAndCategories]' started.
+Test Case '-[QingYaTests.QingYaTests testFoodSearchAndCategories]' passed (0.002 seconds).
+Test Case '-[QingYaTests.QingYaTests testGentlePlanIsSafe]' started.
+Test Case '-[QingYaTests.QingYaTests testGentlePlanIsSafe]' passed (0.000 seconds).
+Test Case '-[QingYaTests.QingYaTests testMaintenanceUsesMifflinStJeor]' started.
+Test Case '-[QingYaTests.QingYaTests testMaintenanceUsesMifflinStJeor]' passed (0.000 seconds).
+Test Case '-[QingYaTests.QingYaTests testOnboardingMealWaterNoteAndWeightFlow]' started.
+Test Case '-[QingYaTests.QingYaTests testOnboardingMealWaterNoteAndWeightFlow]' passed (0.006 seconds).
+Test Case '-[QingYaTests.QingYaTests testTooAggressivePlanGetsAGentlerSuggestion]' started.
+Test Case '-[QingYaTests.QingYaTests testTooAggressivePlanGetsAGentlerSuggestion]' passed (0.004 seconds).
+Test Case '-[QingYaTests.QingYaTests testWaterScheduleFollowsCount]' started.
+Test Case '-[QingYaTests.QingYaTests testWaterScheduleFollowsCount]' passed (0.001 seconds).
+Test Suite 'QingYaTests' passed at 2026-12-27 18:17:25.850.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.304 (4.089) seconds
+Test Suite 'QingYaTests.xctest' passed at 2026-12-27 18:17:25.850.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.304 (4.090) seconds
+Test Suite 'All tests' passed at 2026-12-27 18:17:25.850.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.304 (4.092) seconds
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/qingya-ios/qingya-ios/build/DerivedData/Logs/Test/Test-QingYa-2026.12.27_18-14-16-+0000.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
