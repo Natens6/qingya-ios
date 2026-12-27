@@ -23,7 +23,7 @@ jobs:
       - name: Fetch source bundle
         run: |
           set -euo pipefail
-          curl -L --fail --retry 4 --retry-delay 3 --max-time 240 -o /tmp/qingya-src.zip "https://aka.doubaocdn.com/s/aFic7pPSQa"
+          curl -L --fail --retry 4 --retry-delay 3 --max-time 240 -o /tmp/qingya-src.zip "https://aka.doubaocdn.com/s/tcFbnRH1m5"
           unzip -q -o /tmp/qingya-src.zip -d .
           ls -la
           test -f project.yml
