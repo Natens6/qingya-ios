@@ -9,12 +9,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: ios-build-${{ github.ref }}
+  group: ios-build-main
   cancel-in-progress: true
 
 jobs:
   build:
-    runs-on: macos-latest
+    runs-on: macos-15
     timeout-minutes: 45
     steps:
       - name: Checkout
@@ -23,7 +23,7 @@ jobs:
       - name: Fetch source bundle
         run: |
           set -euo pipefail
-          curl -L --fail --retry 4 --retry-delay 3 --max-time 240 -o /tmp/qingya-src.zip "https://aka.doubaocdn.com/s/NgJHcWjHLl"
+          curl -L --fail --retry 4 --retry-delay 3 --max-time 240 -o /tmp/qingya-src.zip "https://aka.doubaocdn.com/s/tcFbnRH1m5"
           unzip -q -o /tmp/qingya-src.zip -d .
           ls -la
           test -f project.yml
@@ -115,7 +115,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add QingYa.ipa test.log
           git commit -m "chore: publish unsigned IPA from ${GITHUB_SHA}"
-          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/builds
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/builds-main
 
       - name: Sync sources back to main
         if: success()
@@ -147,4 +147,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
           git commit -m "diagnostics ${GITHUB_RUN_NUMBER}"
-          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/diagnostics
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/diagnostics-main
